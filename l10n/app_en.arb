@@ -1,0 +1,9 @@
+{
+  "@@locale": "en",
+  "appTitle": "Field Notes",
+  "greeting": "Hello {name}",
+  "inboxCount": "{count, plural, =0{No notes} one{1 note} other{{count} notes}}",
+  "saveButton": "Save",
+  "deleteConfirm": "Delete {count} notes?",
+  "@greeting": {"placeholders": {"name": {"type": "String"}}}
+}
