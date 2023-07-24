@@ -1,0 +1,8 @@
+{
+  "@@locale": "es",
+  "appTitle": "Notas de campo",
+  "greeting": "Hola {nombre}",
+  "inboxCount": "{count, plural, =0{Sin notas} one{1 nota} other{{count} notas}}",
+  "saveButton": "Guardar",
+  "oldBanner": "Bienvenido"
+}
