@@ -3,3 +3,6 @@
 ## v0.2.0 — 2020-01-28
 - outline Add English ARB template with plural and metadata examples implementation notes in DEVLOG
 
+## v0.5.0 — 2023-07-29
+- refine Add German locale sample with an empty translation value implementation notes in DEVLOG
+
