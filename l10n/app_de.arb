@@ -1,0 +1,8 @@
+{
+  "@@locale": "de",
+  "appTitle": "Feldnotizen",
+  "greeting": "Hallo {name}",
+  "inboxCount": "{count, plural, one{1 Notiz} other{{count} Notizen}}",
+  "saveButton": "",
+  "deleteConfirm": "{count} Notizen löschen?"
+}
