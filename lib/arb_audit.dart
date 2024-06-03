@@ -40,3 +40,41 @@ Set<String> extractPlaceholders(String message) {
   }
   return out;
 }
+
+Map<String, String> messagesFrom(Map<String, dynamic> raw, String file, List<ArbFinding> findings) {
+  final out = <String, String>{};
+  raw.forEach((key, value) {
+    if (key.startsWith('@')) return;
+    if (value is String) {
+      out[key] = value;
+    } else {
+      findings.add(ArbFinding(file, key, 'error', 'non_string_message', 'message value must be a string'));
+    }
+  });
+  return out;
+}
+
+List<ArbFinding> auditLocale(
+  Map<String, dynamic> templateRaw,
+  Map<String, dynamic> localeRaw,
+  String localeFile,
+) {
+  final findings = <ArbFinding>[];
+  final ignored = <ArbFinding>[];
+  final templateMsgs = messagesFrom(templateRaw, 'template', ignored);
+  final locale = messagesFrom(localeRaw, localeFile, findings);
+  final templateKeys = templateMsgs.keys.toSet();
+  final localeKeys = locale.keys.toSet();
+  for (final key in templateKeys.difference(localeKeys).toList()..sort()) {
+    findings.add(ArbFinding(localeFile, key, 'error', 'missing_key', 'missing translation for template key'));
+  }
+  for (final key in localeKeys.difference(templateKeys).toList()..sort()) {
+    findings.add(ArbFinding(localeFile, key, 'warning', 'extra_key', 'key not present in template'));
+  }
+  for (final key in templateKeys.intersection(localeKeys).toList()..sort()) {
+    if (locale[key]!.trim().isEmpty) {
+      findings.add(ArbFinding(localeFile, key, 'warning', 'empty_translation', 'translation is empty'));
+    }
+  }
+  return findings;
+}
