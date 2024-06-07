@@ -4,14 +4,15 @@
 
 **Stack:** Dart
 
-**Status:** v0.5.0 development checkpoint (2023-07-29)
+**Status:** v0.8.0 development checkpoint (2024-06-07)
 
 ## Recent checkpoints
-- v0.1.0 (2020-01-20): Create ARB finding model and placeholder scanner in Dart library
-- v0.2.0 (2020-01-28): outline Add English ARB template with plural and metadata examples implementation notes in DEVLOG
 - v0.3.0 (2021-09-16): Add English ARB template with plural and metadata examples
 - v0.4.0 (2023-07-24): Add Spanish locale sample with missing, extra, and renamed placeholders
 - v0.5.0 (2023-07-29): refine Add German locale sample with an empty translation value implementation notes in DEVLOG
+- v0.6.0 (2024-03-24): Add German locale sample with an empty translation value
+- v0.7.0 (2024-06-03): Add ARB message extraction and key parity checks to audit library
+- v0.8.0 (2024-06-07): record Add placeholder parity checks and deterministic finding ordering implementation notes in DEVLOG
 
 ## Next milestone
-- v0.6.0: Add German locale sample with an empty translation value
+- v0.10.0: Add placeholder parity checks and deterministic finding ordering

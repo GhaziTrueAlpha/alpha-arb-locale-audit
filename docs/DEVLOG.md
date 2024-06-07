@@ -6,3 +6,6 @@
 ## v0.5.0 — 2023-07-29
 - refine Add German locale sample with an empty translation value implementation notes in DEVLOG
 
+## v0.8.0 — 2024-06-07
+- record Add placeholder parity checks and deterministic finding ordering implementation notes in DEVLOG
+
