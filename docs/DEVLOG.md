@@ -9,3 +9,6 @@
 ## v0.8.0 — 2024-06-07
 - record Add placeholder parity checks and deterministic finding ordering implementation notes in DEVLOG
 
+## v0.9.0 — 2024-06-15
+- outline arb_audit.dart design notes ahead of v0.10.0
+

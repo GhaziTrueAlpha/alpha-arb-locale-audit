@@ -4,15 +4,15 @@
 
 **Stack:** Dart
 
-**Status:** v0.8.0 development checkpoint (2024-06-07)
+**Status:** v0.9.0 development checkpoint (2024-06-15)
 
 ## Recent checkpoints
-- v0.3.0 (2021-09-16): Add English ARB template with plural and metadata examples
 - v0.4.0 (2023-07-24): Add Spanish locale sample with missing, extra, and renamed placeholders
 - v0.5.0 (2023-07-29): refine Add German locale sample with an empty translation value implementation notes in DEVLOG
 - v0.6.0 (2024-03-24): Add German locale sample with an empty translation value
 - v0.7.0 (2024-06-03): Add ARB message extraction and key parity checks to audit library
 - v0.8.0 (2024-06-07): record Add placeholder parity checks and deterministic finding ordering implementation notes in DEVLOG
+- v0.9.0 (2024-06-15): outline arb_audit.dart design notes ahead of v0.10.0
 
 ## Next milestone
 - v0.10.0: Add placeholder parity checks and deterministic finding ordering
