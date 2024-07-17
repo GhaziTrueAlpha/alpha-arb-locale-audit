@@ -72,9 +72,24 @@ List<ArbFinding> auditLocale(
     findings.add(ArbFinding(localeFile, key, 'warning', 'extra_key', 'key not present in template'));
   }
   for (final key in templateKeys.intersection(localeKeys).toList()..sort()) {
+    final expected = extractPlaceholders(templateMsgs[key]!);
+    final actual = extractPlaceholders(locale[key]!);
+    final missing = expected.difference(actual).toList()..sort();
+    final extra = actual.difference(expected).toList()..sort();
+    if (missing.isNotEmpty || extra.isNotEmpty) {
+      findings.add(ArbFinding(localeFile, key, 'error', 'placeholder_mismatch', 'placeholders differ from template (missing: ' + missing.join(',') + '; extra: ' + extra.join(',') + ')'));
+    }
     if (locale[key]!.trim().isEmpty) {
       findings.add(ArbFinding(localeFile, key, 'warning', 'empty_translation', 'translation is empty'));
     }
   }
+  findings.sort((a, b) {
+    final c = a.key.compareTo(b.key);
+    if (c != 0) return c;
+    final l = a.level == 'error' ? 0 : 1;
+    final r = b.level == 'error' ? 0 : 1;
+    if (l != r) return l - r;
+    return a.code.compareTo(b.code);
+  });
   return findings;
 }
