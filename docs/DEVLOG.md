@@ -12,3 +12,6 @@
 ## v0.9.0 — 2024-06-15
 - outline arb_audit.dart design notes ahead of v0.10.0
 
+## v0.12.0 — 2024-12-21
+- record Add starter ARB audit tests for Spanish and German sample locales implementation notes in DEVLOG
+
