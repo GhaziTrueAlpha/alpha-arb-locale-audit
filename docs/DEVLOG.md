@@ -15,3 +15,6 @@
 ## v0.12.0 — 2024-12-21
 - record Add starter ARB audit tests for Spanish and German sample locales implementation notes in DEVLOG
 
+## v0.14.0 — 2025-06-20
+- expand Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
+
