@@ -4,15 +4,15 @@
 
 **Stack:** Dart
 
-**Status:** v0.14.0 development checkpoint (2025-06-20)
+**Status:** v0.15.0 development checkpoint (2025-07-02)
 
 ## Recent checkpoints
-- v0.9.0 (2024-06-15): outline arb_audit.dart design notes ahead of v0.10.0
 - v0.10.0 (2024-07-17): Add placeholder parity checks and deterministic finding ordering
 - v0.11.0 (2024-12-12): Create basic ARB audit CLI printing findings for locale files
 - v0.12.0 (2024-12-21): record Add starter ARB audit tests for Spanish and German sample locales implementation notes in DEVLOG
 - v0.13.0 (2025-06-18): Add starter ARB audit tests for Spanish and German sample locales
 - v0.14.0 (2025-06-20): expand Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
+- v0.15.0 (2025-07-02): document Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
 
 ## Next milestone
 - v0.16.0: Replace naive brace scan with ICU-aware placeholder extraction

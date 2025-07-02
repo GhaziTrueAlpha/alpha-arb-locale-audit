@@ -18,3 +18,6 @@
 ## v0.14.0 — 2025-06-20
 - expand Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
 
+## v0.15.0 — 2025-07-02
+- document Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
+
