@@ -25,18 +25,30 @@ Set<String> extractPlaceholders(String message) {
   final out = <String>{};
   var i = 0;
   while (i < message.length) {
-    if (message[i] == '{') {
-      final end = message.indexOf('}', i + 1);
-      if (end > i + 1) {
-        final name = message.substring(i + 1, end);
-        if (name.isNotEmpty && isIdentStart(name.codeUnitAt(0)) && name.codeUnits.every(isIdentChar)) {
+    if (message.codeUnitAt(i) == 123) {
+      var j = i + 1;
+      while (j < message.length && isIdentChar(message.codeUnitAt(j))) {
+        j++;
+      }
+      if (j > i + 1 && isIdentStart(message.codeUnitAt(i + 1))) {
+        final name = message.substring(i + 1, j);
+        final next = j < message.length ? message.codeUnitAt(j) : 125;
+        if ((next == 125 || next == 44 || next == 32) && name != 'plural' && name != 'select' && name != 'selectordinal') {
           out.add(name);
         }
-        i = end + 1;
-        continue;
       }
+      var depth = 1;
+      var k = i + 1;
+      while (k < message.length && depth > 0) {
+        final c = message.codeUnitAt(k);
+        if (c == 123) depth++;
+        if (c == 125) depth--;
+        k++;
+      }
+      i = k;
+    } else {
+      i++;
     }
-    i++;
   }
   return out;
 }
