@@ -21,3 +21,6 @@
 ## v0.15.0 — 2025-07-02
 - document Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
 
+## v0.17.0 — 2026-09-21
+- clarify Validate ARB metadata placeholders and flag orphan metadata entries implementation notes in DEVLOG
+
