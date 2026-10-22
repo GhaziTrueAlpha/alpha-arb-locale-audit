@@ -66,6 +66,30 @@ Map<String, String> messagesFrom(Map<String, dynamic> raw, String file, List<Arb
   return out;
 }
 
+List<ArbFinding> metadataIssues(Map<String, dynamic> raw, Map<String, String> messages, String file) {
+  final out = <ArbFinding>[];
+  raw.forEach((key, value) {
+    if (!key.startsWith('@') || key.startsWith('@@')) return;
+    final msgKey = key.substring(1);
+    final message = messages[msgKey];
+    if (message == null) {
+      out.add(ArbFinding(file, msgKey, 'warning', 'orphan_metadata', 'metadata entry has no matching message'));
+      return;
+    }
+    if (value is! Map) return;
+    final placeholders = value['placeholders'];
+    if (placeholders is! Map) return;
+    final declared = placeholders.keys.map((e) => e.toString()).toSet();
+    final used = extractPlaceholders(message);
+    final missing = used.difference(declared).toList()..sort();
+    final unused = declared.difference(used).toList()..sort();
+    if (missing.isNotEmpty || unused.isNotEmpty) {
+      out.add(ArbFinding(file, msgKey, 'warning', 'metadata_mismatch', 'metadata placeholders differ from message (missing: ' + missing.join(',') + '; unused: ' + unused.join(',') + ')'));
+    }
+  });
+  return out;
+}
+
 List<ArbFinding> auditLocale(
   Map<String, dynamic> templateRaw,
   Map<String, dynamic> localeRaw,
@@ -95,6 +119,7 @@ List<ArbFinding> auditLocale(
       findings.add(ArbFinding(localeFile, key, 'warning', 'empty_translation', 'translation is empty'));
     }
   }
+  findings.addAll(metadataIssues(localeRaw, locale, localeFile));
   findings.sort((a, b) {
     final c = a.key.compareTo(b.key);
     if (c != 0) return c;
