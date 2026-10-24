@@ -4,15 +4,15 @@
 
 **Stack:** Dart
 
-**Status:** v0.17.0 development checkpoint (2026-09-21)
+**Status:** v0.19.0 development checkpoint (2026-10-24)
 
 ## Recent checkpoints
-- v0.12.0 (2024-12-21): record Add starter ARB audit tests for Spanish and German sample locales implementation notes in DEVLOG
-- v0.13.0 (2025-06-18): Add starter ARB audit tests for Spanish and German sample locales
 - v0.14.0 (2025-06-20): expand Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
 - v0.15.0 (2025-07-02): document Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
 - v0.16.0 (2026-09-11): Replace naive brace scan with ICU-aware placeholder extraction
 - v0.17.0 (2026-09-21): clarify Validate ARB metadata placeholders and flag orphan metadata entries implementation notes in DEVLOG
+- v0.18.0 (2026-10-22): Validate ARB metadata placeholders and flag orphan metadata entries
+- v0.19.0 (2026-10-24): capture Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
 
 ## Next milestone
-- v0.18.0: Validate ARB metadata placeholders and flag orphan metadata entries
+- v0.21.0: Add ICU placeholder, metadata mismatch, and non-string ARB test cases

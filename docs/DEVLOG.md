@@ -24,3 +24,6 @@
 ## v0.17.0 — 2026-09-21
 - clarify Validate ARB metadata placeholders and flag orphan metadata entries implementation notes in DEVLOG
 
+## v0.19.0 — 2026-10-24
+- capture Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
+
