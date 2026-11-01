@@ -27,3 +27,6 @@
 ## v0.19.0 — 2026-10-24
 - capture Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
 
+## v0.20.0 — 2026-11-01
+- summarize Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
+
