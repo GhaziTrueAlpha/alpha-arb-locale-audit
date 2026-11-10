@@ -30,3 +30,6 @@
 ## v0.20.0 — 2026-11-01
 - summarize Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
 
+## v0.22.0 — 2026-11-10
+- refine Add JSON, strict, locale labeling, and load error handling to ARB CLI implementation notes in DEVLOG
+

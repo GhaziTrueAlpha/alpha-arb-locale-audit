@@ -4,15 +4,15 @@
 
 **Stack:** Dart
 
-**Status:** v0.20.0 development checkpoint (2026-11-01)
+**Status:** v0.22.0 development checkpoint (2026-11-10)
 
 ## Recent checkpoints
-- v0.15.0 (2025-07-02): document Replace naive brace scan with ICU-aware placeholder extraction implementation notes in DEVLOG
-- v0.16.0 (2026-09-11): Replace naive brace scan with ICU-aware placeholder extraction
 - v0.17.0 (2026-09-21): clarify Validate ARB metadata placeholders and flag orphan metadata entries implementation notes in DEVLOG
 - v0.18.0 (2026-10-22): Validate ARB metadata placeholders and flag orphan metadata entries
 - v0.19.0 (2026-10-24): capture Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
 - v0.20.0 (2026-11-01): summarize Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
+- v0.21.0 (2026-11-08): Add ICU placeholder, metadata mismatch, and non-string ARB test cases
+- v0.22.0 (2026-11-10): refine Add JSON, strict, locale labeling, and load error handling to ARB CLI implementation notes in DEVLOG
 
 ## Next milestone
-- v0.21.0: Add ICU placeholder, metadata mismatch, and non-string ARB test cases
+- v1.0.0: Add JSON, strict, locale labeling, and load error handling to ARB CLI
