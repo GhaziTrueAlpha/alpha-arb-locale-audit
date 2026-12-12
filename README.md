@@ -1,18 +1,37 @@
 # ARB Locale Parity Auditor
 
-> Flutter teams ship ARB translation files that drift from the template, causing missing labels, mismatched placeholder names, and broken ICU plurals at runtime. This pure Dart 3 CLI audits every locale against a template, understands ICU plural and select brace nesting, and validates metadata placeholder declarations.
+Flutter teams ship ARB translation files that drift from the template, causing missing labels, mismatched placeholder names, and broken ICU plurals at runtime. This pure Dart 3 CLI audits every locale against a template, understands ICU plural and select brace nesting, and validates metadata placeholder declarations.
 
-**Stack:** Dart
+**Stack:** Dart  
+**Edition:** Public  
+**Maintainer:** Alpha Insiders
 
-**Status:** v0.22.0 development checkpoint (2026-11-10)
+## Features
+- Detects missing keys, extra keys, empty translations, and placeholder mismatches
+- ICU-aware placeholder scanner handles plural, select, and nested brace blocks
+- Validates @key metadata placeholders and flags orphan metadata entries
+- Emits text or JSON reports with strict mode and per-file parse errors
 
-## Recent checkpoints
-- v0.17.0 (2026-09-21): clarify Validate ARB metadata placeholders and flag orphan metadata entries implementation notes in DEVLOG
-- v0.18.0 (2026-10-22): Validate ARB metadata placeholders and flag orphan metadata entries
-- v0.19.0 (2026-10-24): capture Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
-- v0.20.0 (2026-11-01): summarize Add ICU placeholder, metadata mismatch, and non-string ARB test cases implementation notes in DEVLOG
-- v0.21.0 (2026-11-08): Add ICU placeholder, metadata mismatch, and non-string ARB test cases
-- v0.22.0 (2026-11-10): refine Add JSON, strict, locale labeling, and load error handling to ARB CLI implementation notes in DEVLOG
+## Quick start
+```bash
+Run dart run bin/arb_audit.dart l10n/app_en.arb l10n/app_es.arb l10n/app_de.arb, adding --json or --strict as needed. Run tests with dart run test/arb_audit_test.dart.
+```
 
-## Next milestone
-- v1.0.0: Add JSON, strict, locale labeling, and load error handling to ARB CLI
+## Project layout
+- `CHANGELOG.md`
+- `LICENSE`
+- `README.md`
+- `VERSION`
+- `bin/arb_audit.dart`
+- `docs/DEVLOG.md`
+- `l10n/app_de.arb`
+- `l10n/app_en.arb`
+- `l10n/app_es.arb`
+- `lib/arb_audit.dart`
+- `test/arb_audit_test.dart`
+
+## Versioning
+This repository follows a versioned commit timeline: each commit in the history records a concrete milestone, starting from 0.1.0 up to v1.0.0. See `CHANGELOG.md` for the full release timeline.
+
+## License
+MIT © 2026 Alpha Insiders
